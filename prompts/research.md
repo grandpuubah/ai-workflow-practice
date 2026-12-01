@@ -1,10 +1,10 @@
-Research Brief
+Research Brief (v2)
 
 - Goal: compare AI agent Git workflows
-- Constraint: do not log prompt text to the terminal
-- Output: a short Markdown summary
+- Constraint: NEVER log prompt text or keys to the terminal
+- Output: short Markdown summary in outputs/
 
 Steps
 1. Draft findings as Markdown.
-2. Keep outputs in outputs/.
+2. Sanity-check for secrets before writing.
 3. Run from the repo root.
